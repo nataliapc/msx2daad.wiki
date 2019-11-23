@@ -1,4 +1,4 @@
-#MSX2DAAD Wiki Home
+# MSX2DAAD Wiki Home
 
 This project is a DAAD interpreter created from scratch for MSX2/MSX2+ systems and using the graphical capabilities of this machines.
 
@@ -8,18 +8,18 @@ You can see and download the classic interpreters and development environment [h
 
 ***
 
-###Index:
+### Index:
 
-- [About DAAD](about_daad.md) 
-- [Using DRC](using_drc.md)  (DAAD Reborn Compiler)
-- [Understanding DSF source file format](understanding_dsf_format.md) 
-- [DAAD Condacts: a quick reference](daad_condacts.md) 
-- [MSX2DAAD features & limits](msx2daad_features_limits.md) 
+- [[About DAAD|about-daad]]
+- [[Using DRC]|using-drc]]  (DAAD Reborn Compile)
+- [[Understanding DSF source file format|understanding-dsf-format]]
+- [[DAAD Condacts: a quick reference|daad-condacts]]
+- [[MSX2DAAD features & limits|msx2daad-features-limits]]
 
-###Tutorials:
+### Tutorials:
 - [A DAAD tutorial for beginners](https://medium.com/@uto_dev/a-daad-tutorial-for-beginners-1-b2568ec4df05) (english tutorial by [Uto](https://github.com/utodev))
 
-###Downloads:
+### Downloads:
 
 - [MSX2DAAD source code](https://github.com/nataliapc/msx2daad)
 - [MSX2DAAD binaries releases](https://github.com/nataliapc/msx2daad/releases)
