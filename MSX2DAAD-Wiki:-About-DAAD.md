@@ -8,7 +8,8 @@ The ***DAAD***, acronym for *"AD Adventure Designer"* (*"Diseñador de Aventuras
 
 ## Data sheet
 
-| :---: | :---: |
+| Field | Data |
+| --- | --- |
 | **Title:** | DAAD (*Diseñador de Aventuras AD*) |
 | **Author:** | [*Tim Gilberts*](http://wiki.caad.es/Tim_Gilberts)  |
 | **Creation date:** | *1988* |
@@ -60,7 +61,7 @@ Finally, after speculating on the possibility of reselling the ***DAAD*** for a 
 The games made with this parser were the following:
 
 | Year | Title |
-| :---: | :---: |
+| :---: | --- |
 | 1989 | [**La Aventura Original**](http://wiki.caad.es/La_Aventura_Original) (*The Original Adventure*) |
 | 1989 | [**Jabato**](http://wiki.caad.es/Jabato) |
 | 1990 | [**Cozumel**](http://wiki.caad.es/Cozumel) |
