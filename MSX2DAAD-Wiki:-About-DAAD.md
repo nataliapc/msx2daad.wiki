@@ -14,10 +14,10 @@ The ***DAAD***, acronym for *"AD Adventure Designer"* (*"Diseñador de Aventuras
 | --- | --- |
 | **Title:** | DAAD (*Diseñador de Aventuras AD*) |
 | **Author:** | [*Tim Gilberts*](http://wiki.caad.es/Tim_Gilberts)  |
-| **Creation date:** | *1988* |
+| **Creation&nbsp;date:** | *1988* |
 | **Publisher:** | [*Aventuras AD*](http://wiki.caad.es/Aventuras_AD) |
 | **Plataformas:** | *Spectrum, Amstrad CPC, Commodore 64, MSX, Commodore Amiga, Amstrad PCW, Atari ST, MS-DOS* |
-| **Latest version:** | *2.8* |
+| **Latest&nbsp;version:** | *2.8* |
 | **Price:** | *Sold exclusively to Aventuras AD for more than 2,500,000 pts (~15.000€). Subsequently, the AD itself put it up for sale for 1,000,000 pts without finding a buyer.* |
 
 ## Tim Gilberts and the development of DAAD
