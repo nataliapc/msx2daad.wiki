@@ -1,5 +1,7 @@
 Main article in spanish from [CAAD Wiki website](http://wiki.caad.es/DAAD) .
 
+[[Go back to Index|Home]]
+
 ***
 
 ## DAAD
@@ -8,14 +10,14 @@ The ***DAAD***, acronym for *"AD Adventure Designer"* (*"Diseñador de Aventuras
 
 ## Data sheet
 
-| Field | Data |
+| Field | Data  |
 | --- | --- |
 | **Title:** | DAAD (*Diseñador de Aventuras AD*) |
 | **Author:** | [*Tim Gilberts*](http://wiki.caad.es/Tim_Gilberts)  |
 | **Creation date:** | *1988* |
 | **Publisher:** | [*Aventuras AD*](http://wiki.caad.es/Aventuras_AD) |
 | **Plataformas:** | *Spectrum, Amstrad CPC, Commodore 64, MSX, Commodore Amiga, Amstrad PCW, Atari ST, MS-DOS* |
-| **Latest version:** *2.8* |
+| **Latest version:** | *2.8* |
 | **Price:** | *Sold exclusively to Aventuras AD for more than 2,500,000 pts (~15.000€). Subsequently, the AD itself put it up for sale for 1,000,000 pts without finding a buyer.* |
 
 ## Tim Gilberts and the development of DAAD
@@ -60,7 +62,7 @@ Finally, after speculating on the possibility of reselling the ***DAAD*** for a 
 
 The games made with this parser were the following:
 
-| Year | Title |
+| Year | Title  |
 | :---: | --- |
 | 1989 | [**La Aventura Original**](http://wiki.caad.es/La_Aventura_Original) (*The Original Adventure*) |
 | 1989 | [**Jabato**](http://wiki.caad.es/Jabato) |
