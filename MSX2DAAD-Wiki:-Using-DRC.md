@@ -27,9 +27,11 @@ There are several reasons:
 
 ## How to use DRC with MSX2DAAD
 
-If you don't have your own adventure **DSF** you can see the other related wiki sections, or download a **BLANK DSF** template from [here](https://github.com/nataliapc/msx2daad/releases) .
+If you don't have your own adventure **DSF** you can read the related wiki sections, or download a **BLANK DSF** template from [here](https://github.com/nataliapc/msx2daad/releases) .
 
-Is we said there are two steps: using **DRF** (front-end) and **DRB** (back-end) compilers:
+As we said there are two steps: using **DRF** (front-end) and **DRB** (back-end) compilers:
+
+***
 
 #### 1st step: DRF
 
@@ -42,6 +44,8 @@ This instruction means:
 - `BLANK_EN.DSF`: Compile this **DSF** file. There is **DSF** templates for english of spanish adventures.
 
 You can see now the generated `BLANK_EN.json` file at the same folder.
+
+***
 
 #### 2nd step: DRB
 
@@ -64,7 +68,7 @@ This step generates the final `BLANK_EN.DDB` file that **must be renamed** to `D
 
 ## Final considerations
 
-If you use the `XMESSAGE` virtual condact to externalize some texts to another disk file, a `0.XMB` is created too.
+If you use the `XMESSAGE` virtual condact to externalize some texts to a disk file, a `0.XMB` is created too.
 
 You **must rename** it to `TEXTS.XDB` and copy it to your adventure disk.
 
