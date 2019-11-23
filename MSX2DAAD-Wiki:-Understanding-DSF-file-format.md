@@ -6,13 +6,15 @@
 
 The **DSF** files must encoded with Windows-1252 or ISO-8859-1 encoding charset.
 
-Is you use a Windows system you should not have a problem with this since this encoding is used natively.
+Is you are using a Windows system you should not have any problem with this since this encoding is used natively.
 
 Is you use other operating systems (UTF-8 based for example), you must use an editor that allows you to change the encoding to one of those named above.
 
 You can use [EAAD](https://github.com/daad-adventure-writer/EAAD) that is a text editor specially created to create DAAD adventures.
 
-You can use too editor like [VSCodium](https://github.com/VSCodium/vscodium/releases) that have [a plugin](https://marketplace.visualstudio.com/items?itemName=ainslec.daad-paws-sce) for highlightning DSF syntax.
+You can use too editors like [VSCodium](https://github.com/VSCodium/vscodium/releases) that have [a plugin](https://marketplace.visualstudio.com/items?itemName=ainslec.daad-paws-sce) for highlightning DSF syntax.
+
+***
 
 ## The main sections
 
@@ -41,7 +43,7 @@ The format to create a new vocabulary entry is:
 
 Where `<word>` is the new word added, `<id number>` is his word ID, and `<type>` is the word type. Example:
 
-`TABLE 20 noun`
+`TABLE 20 noun`  
 `FLY 12 verb`
 
 Word with same id and type are **synonims**.
@@ -199,6 +201,8 @@ You can read more about all the existing contacts in the wiki section about them
 #### /PRO 6
 
 This process initialize the DAAD system: the game resets the `windows`, the `flags`, and show the presentation text if any.
+
+***
 
 ### /END
 
