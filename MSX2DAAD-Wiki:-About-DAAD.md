@@ -1,5 +1,3 @@
-# MSX2DAAD Wiki: About DAAD
-
 Main article in spanish from [CAAD Wiki website](http://wiki.caad.es/DAAD) .
 
 ***
