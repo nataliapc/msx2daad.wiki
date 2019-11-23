@@ -8,6 +8,7 @@ The ***DAAD***, acronym for *"AD Adventure Designer"* (*"Diseñador de Aventuras
 
 ## Data sheet
 
+| :---: | :---: |
 | **Title:** | DAAD (*Diseñador de Aventuras AD*) |
 | **Author:** | [*Tim Gilberts*](http://wiki.caad.es/Tim_Gilberts)  |
 | **Creation date:** | *1988* |
@@ -46,16 +47,20 @@ In principle, the prize for the single winner consisted of *200,000 pts* in cash
 
 However, the contest faced several problems (such a high participation, ***Aventuras AD*** crisis, and 8-bit computers, etc.) were not expected, so it was finally decided not to grant the initial prize to a single winner , but to offer seven semifinalists a shared prize (with the acceptance of all the finalists) consisting of making the ***DAAD*** available to them, in addition to a one-week stay in Valencia for each winner in order to teach them how the program works. Finally ***Aventuras AD*** also offered to put in the hands of the main commercial houses the new works carried out by the winners of the contest to facilitate them to achieve their commercialization. All the finalists accepted the agreement and received their copy of the ***DAAD***,
 
-## Problems arising from the price of DAAD
+## The fall of "Aventuras AD"
 
-The company's initial plans to publish up to ten adventures per year were far from reality. In its five years of existence ***Aventuras AD*** only produced six adventures plus one promotion. The exorbitant price of ***DAAD*** was a constant burden on the company, in some adventures payments were delayed, some programmer even left the company for this, and the last adventure did not even get paid by ***Dinamic***.
+The company's initial plans to publish up to ten adventures per year were far from reality. In its five years of existence ***Aventuras AD*** only produced six adventures plus one promotion. The exorbitant price of ***DAAD*** was a constant burden on the company.
 
-Finally, after speculating on the possibility of reselling the ***DAAD*** for a million pesetas without being achieved, ***Aventuas AD*** finally abandoned the production of adventures in 1993.
+In some adventures payments were delayed, some programmer even left the company for this, and the last adventure did not even get paid by ***Dinamic***.
+
+Finally, after speculating on the possibility of reselling the ***DAAD*** for a million pesetas without being achieved, ***Aventuras AD*** finally abandoned the production of adventures in 1993.
 
 ## Production
 
 The games made with this parser were the following:
 
+| Year | Title |
+| :---: | :---: |
 | 1989 | [**La Aventura Original**](http://wiki.caad.es/La_Aventura_Original) (*The Original Adventure*) |
 | 1989 | [**Jabato**](http://wiki.caad.es/Jabato) |
 | 1990 | [**Cozumel**](http://wiki.caad.es/Cozumel) |
