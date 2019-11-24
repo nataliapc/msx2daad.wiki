@@ -13,7 +13,7 @@ You can see and download the classic interpreters and development environment [h
 - [[About DAAD|MSX2DAAD-Wiki:-About-DAAD]]
 - [[Using DRC with MSX2DAAD|MSX2DAAD-Wiki:-Using-DRC]]  (DAAD Reborn Compile)
 - [[Understanding DSF source file format|MSX2DAAD-Wiki:-Understanding-DSF-file-format]]
-- [[DAAD Condacts: a quick reference|daad-condacts]]
+- [[DAAD Condacts: a quick reference|MSX2DAAD-Wiki:-DAAD-Condacts:-a-quick-reference]]
 - [[MSX2DAAD features & limits|msx2daad-features-limits]]
 
 ### Tutorials:

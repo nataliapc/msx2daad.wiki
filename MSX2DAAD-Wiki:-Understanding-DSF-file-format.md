@@ -4,15 +4,15 @@
 
 ## Editors & Charset encoding
 
-The **DSF** files must encoded with Windows-1252 or ISO-8859-1 encoding charset.
+The **DSF** files must encoded with *Windows-1252* or *ISO-8859-1* encoding charset.
 
-Is you are using a Windows system you should not have any problem with this since this encoding is used natively.
+Is you are using a Windows system you should not have any problem with this since these encodings are used natively.
 
 Is you use other operating systems (UTF-8 based for example), you must use an editor that allows you to change the encoding to one of those named above.
 
 You can use [EAAD](https://github.com/daad-adventure-writer/EAAD) that is a text editor specially created to create DAAD adventures.
 
-You can use too editors like [VSCodium](https://github.com/VSCodium/vscodium/releases) that have [a plugin](https://marketplace.visualstudio.com/items?itemName=ainslec.daad-paws-sce) for highlightning DSF syntax.
+You can use too editors like [VS Codium](https://github.com/VSCodium/vscodium/releases) that have [a plugin](https://marketplace.visualstudio.com/items?itemName=ainslec.daad-paws-sce) for highlightning DSF syntax.
 
 ***
 
@@ -46,7 +46,7 @@ Where `<word>` is the new word added, `<id number>` is his word ID, and `<type>`
 `TABLE 20 noun`  
 `FLY 12 verb`
 
-Word with same id and type are **synonims**.
+Word with same id and type are **synonyms**.
 
 ***
 
