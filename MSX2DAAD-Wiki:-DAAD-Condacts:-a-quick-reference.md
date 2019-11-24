@@ -693,7 +693,7 @@ Routines 9 and 10 use the first GFX parameter 'pa' to point at a four flag data 
 
 Note that most machines only use the most significant bits. E.g PC the top 6, ST (and MSX2) the top 3 and Amiga the top 4! This system allows the same numbers to represent the same colours in each machine.
 
-# Actions for show pictures
+# Actions to show pictures
 
 ### PICTURE
 
