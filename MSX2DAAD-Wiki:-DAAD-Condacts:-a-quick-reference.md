@@ -17,7 +17,7 @@
 - [Actions to manipulate flags](#actions-to-manipulate-flags) *(11 condacts)*
 - [Actions to manipulate player flags](#actions-to-manipulate-player-flags) *(3 condacts)*
 - [Actions for screen mode/format flags](#actions-for-screen-modeformat-flags) *(3 condacts)*
-- [Actions for screen control & output](#actions-for-screen-control--output) *(20 condacts)*
+- [Actions for screen control and output](#actions-for-screen-control-and-output) *(20 condacts)*
 - [Actions for listing objects](#actions-for-listing-objects) *(2 condacts)*
 - [Actions for current game state save/load](#actions-for-current-game-state-saveload) *(4 condacts)*
 - [Actions to pause game](#actions-to-pause-game) *(2 condacts)*
@@ -27,6 +27,7 @@
 - [Actions to call external routines](#actions-to-call-external-routines) *(4 condacts)*
 - [Actions to show pictures](#actions-to-show-pictures) *(2 condacts)*
 - [Actions miscellaneous](#actions-miscellaneous) *(2 condacts)*
+- [New DRC virtual condacts](#drc-virtual-condacts) *(4 condacts)*
 
 ***
 
@@ -539,11 +540,17 @@ Prints a carriage return/line feed.
 
 #### MES mesno
 
-Prints Message mesno.
+Prints Message mesno.  
+With DRC you can also use the syntax:
+
+	MES "This is a message"
 
 #### MESSAGE mesno
 
-Prints Message mesno., then carries out a NEWLINE action.
+Prints Message mesno., then carries out a NEWLINE action.  
+With DRC you can also use the syntax:
+
+	MESSAGE "This is a message"
 
 #### SYSMESS sysno
 
@@ -808,5 +815,82 @@ Example:
 	BEEP  50  126       ; O4 D#
 	BEEP  50  154       ; O5 F
 	BEEP  50  170       ; O6 C#
+
+***
+
+## DRC virtual condacts
+
+DRC compiles these condacts depending the platform target/subtarget you use to maintain platform compatibility (ZX, C64, PC, MSX, PCW, etc).
+
+For MSX2DAAD the equivalences are:
+
+#### XPICTURE picno
+
+Equivalent to:
+
+	PICTURE picno
+	DISPLAY 0
+
+#### XMESSAGE 
+
+Equivalent to `MESSAGE` but the message text is write to a external disk file to keep free space in the DDB file:
+
+	XMESSAGE "This is a message"
+
+#### XMES
+
+Equivalent to `MES` but the message text is write to a external disk file to keep free space in the DDB file:
+
+	XMES "This is a message"
+
+#### XLOAD opt
+
+Equivalent to `LOAD opt`. It's used to maintain compatibility.
+
+#### XSAVE opt
+
+Equivalent to `SAVE opt`. It's used to maintain compatibility.
+
+#### XBEEP length tone
+
+Equivalent to `BEEP length tone`. It's used to maintain compatibility.
+
+#### XPLAY mmlString
+
+This condact expands to the `XBEEP`condacts needed to play the `mmlString` music.
+
+The `mmlString` use a very similar format as MSX Basic **PLAY** instruction but with just one channel:
+
+| Command | Description |
+| :--- | :--- |
+| `A-G#n.` | Notes:`CDEFGAB`. `#`/`+` sharp, `-` flat. `n` is length in `1/n` fullnote. `.` is period. |
+| `Tn` | Specifies the tempo (number of quarter notes per minute) `n`=32...255 [default: 120] |
+| `On` | Default octave for notes from here. `n`=1...8 [default: 4] |
+| `Ln` | Default note length for notes from here. `n` is length in `1/n` fullnote..  |
+| `Rn.` | Create a silence of `1/n` fullnote length. `.` is period. |
+| `Nn` | Note pitch. `n`=0...96. 0=C octave 1. Each number increment halt tone. |
+| `Vn` | Volume. `n`=0...15 [default: 8] Not supported at this time. |
+| `<` | Decrease one octave. |
+| `>` | Increase one octave. |
+
+Example:
+
+	> PLAY   PIANO
+		; Minuet Boccherini
+		XPLAY "T110O5G16F#16G16A16G8O4G4B4O5D8D8C8C4C16O4B16O5C16D16C8O4D4A4O5C8C8"
+		XPLAY "T110O4B8B4O5G4.E16D8C#8C#8C#8G4.E16D8C#8C#8C#8G4.E16F#8D8O4B8"
+		XPLAY "T110O5G8E4.D32E32D4"
+		MESSAGE "Sounds nice!"
+		DONE
+
+You can search for a lot of MML files here: https://archeagemmllibrary.com/
+
+#### XPART num
+
+Equivalent to Maluva extern call:
+
+	EXTERN num 4
+
+Is not implemented/used in MSX2DAAD.
 
 ***
