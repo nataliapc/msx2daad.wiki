@@ -4,11 +4,11 @@ Main article in spanish from [CAAD Wiki website](http://wiki.caad.es/DAAD) .
 
 ***
 
-![ ](images/logo_daad.png)
-
 ## DAAD
 
 The ***DAAD***, acronym for *"AD Adventure Designer"* (*"Diseñador de Aventuras AD"* in spanish), was the authoring system used by [***Aventuras AD***](http://wiki.caad.es/Aventuras_AD) to create their conversational adventures. The system was based on [***SWAN***](http://wiki.caad.es/SWAN) (*"System Without a Name"*), which in turn was an evolution of the [***PAWS***](http://wiki.caad.es/PAWS) that was sold commercially by [***Gilsoft***](http://wiki.caad.es/Gilsoft).
+
+![ ](images/logo_daad.png)
 
 ## Data sheet
 
