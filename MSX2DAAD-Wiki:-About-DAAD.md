@@ -4,6 +4,8 @@ Main article in spanish from [CAAD Wiki website](http://wiki.caad.es/DAAD) .
 
 ***
 
+![ ](images/logo_daad.png)
+
 ## DAAD
 
 The ***DAAD***, acronym for *"AD Adventure Designer"* (*"Diseñador de Aventuras AD"* in spanish), was the authoring system used by [***Aventuras AD***](http://wiki.caad.es/Aventuras_AD) to create their conversational adventures. The system was based on [***SWAN***](http://wiki.caad.es/SWAN) (*"System Without a Name"*), which in turn was an evolution of the [***PAWS***](http://wiki.caad.es/PAWS) that was sold commercially by [***Gilsoft***](http://wiki.caad.es/Gilsoft).
@@ -52,9 +54,9 @@ However, the contest faced several problems (such a high participation, ***Avent
 
 ## The fall of "Aventuras AD"
 
-The company's initial plans to publish up to ten adventures per year were far from reality. In its five years of existence ***Aventuras AD*** only produced six adventures plus one promotion. The exorbitant price of ***DAAD*** was a constant burden on the company.
+The company's initial plans to publish up to ten adventures per year were far from reality. In its five years of existence ***Aventuras AD*** only produced six adventures plus one promotion. The develop price of ***DAAD*** was a constant burden on the company.
 
-In some adventures payments were delayed, some programmer even left the company for this, and the last adventure did not even get paid by ***Dinamic***.
+In some adventures payments were delayed, causing several programmers to leave the company. Even the last adventure did not get paid by ***Dinamic***.
 
 Finally, after speculating on the possibility of reselling the ***DAAD*** for a million pesetas without being achieved, ***Aventuras AD*** finally abandoned the production of adventures in 1993.
 

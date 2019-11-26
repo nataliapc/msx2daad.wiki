@@ -21,9 +21,9 @@ There are several reasons:
 
 - It applies some specific optimizations, not related to text compressions, which makes the output **DDB** file smaller.
 
-- You will be able to write `MESSAGE "a message text"` instead of having to create a message in **/MTX** section and then write `MESSAGE n` at processes section with the message number.
+- You will be able to write `MESSAGE "a message text"` instead of having to create a message at **/MTX** section and then write `MESSAGE n` with the message number at processes section.
 
-- Developming of *virtual condacts* to do the creation of adventures easier.
+- Developing of *virtual condacts* to do easiest the creation of adventures.
 
 ## How to use DRC with MSX2DAAD
 
@@ -33,25 +33,25 @@ As we said there are two steps: using **DRF** (front-end) and **DRB** (back-end)
 
 ***
 
-#### 1st step: DRF
+### 1st step: DRF
 
 `C:\> drf MSX2 8_6 BLANK_EN.DSF`
 
 This instruction means:
 
 - `MSX2`: Compile for **MSX2** system.
-- `8_6`: This game must use **SCREEN 8** mode, and a font of **6 pixels wide**.
+- `8_6`: This game use **SCREEN 8** mode, and a font of **6 pixels wide**.
 - `BLANK_EN.DSF`: Compile this **DSF** file. There is **DSF** templates for english of spanish adventures.
 
 You can see now the generated `BLANK_EN.json` file at the same folder.
 
 ***
 
-#### 2nd step: DRB
+### 2nd step: DRB
 
-For this step you need to be instaled the **PHP** interpreter and include the **PHP.EXE** executable in the **system path**.
+You need **PHP** interpreter installed and include the **PHP.EXE** executable in the **system path**.
 
-You can find is a lot of tutorials of **how to do** this searching at **Google**.
+You can find is a lot of tutorials of **how to do** about this searching at **Google**.
 
 Once installed and running type:
 
@@ -68,7 +68,7 @@ This step generates the final `BLANK_EN.DDB` file that **must be renamed** to `D
 
 ## Final considerations
 
-If you use the `XMESSAGE` virtual condact to externalize some texts to a disk file, a `0.XMB` is created too.
+If you use the `XMESSAGE` virtual condact to externalize some texts to a disk file, a `0.XMB` file is created too.
 
 You **must rename** it to `TEXTS.XDB` and copy it to your adventure disk.
 
