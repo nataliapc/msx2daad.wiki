@@ -204,10 +204,21 @@ This is the most important process: the sentences table.
 Each sentence the player can or must use is defined here. Several examples can be:
 
 	> EAT    APPLE    AT      1
-	                  CARRIED  objAPPLE
+	                  PRESENT  objAPPLE
 	                  MESSAGE "It tastes so good!"
 	                  PLACE    objAPPLE    NOT_CREATED
 	                  DONE
+
+Above code is equivalent to this pseudo-code:
+
+	IF ORDER="EAT APPLE" AND
+	   PLAYER is_at_location 1 AND
+	   objApple = currentLocation OR carried
+	THEN
+	   PRINT "It tastes so good!"
+	   objApple = notCreated
+	ENDIF
+
 
 If player write `"EAT APPLE"`, and the current location is `1`, and the `objAPPLE` is `CARRIED` then the message is printed and `objAPPLE` is placed like `NOT_CREATED` and disappears from the inventory.
 
