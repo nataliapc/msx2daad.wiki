@@ -29,7 +29,7 @@ Is you use other operating systems (UTF-8 based for example), you must use an ed
 
 You can use [EAAD](https://github.com/daad-adventure-writer/EAAD) that is a text editor specially created to edit DAAD adventures.
 
-You can also use editors like [VS Codium](https://github.com/VSCodium/vscodium/releases) that have [a plugin](https://marketplace.visualstudio.com/items?itemName=ainslec.daad-paws-sce) for highlightning DSF syntax.
+You can also use editors like [VS Codium](https://github.com/VSCodium/vscodium/releases) that has [a nice plugin](https://marketplace.visualstudio.com/items?itemName=ainslec.daad-paws-sce) for highlightning DSF syntax.
 
 ***
 

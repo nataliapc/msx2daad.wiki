@@ -27,7 +27,7 @@
 - [Actions to call external routines](#actions-to-call-external-routines) *(4 condacts)*
 - [Actions to show pictures](#actions-to-show-pictures) *(2 condacts)*
 - [Actions miscellaneous](#actions-miscellaneous) *(2 condacts)*
-- [New DRC virtual condacts](#drc-virtual-condacts) *(4 condacts)*
+- [New DRC virtual condacts](#drc-virtual-condacts) *(8 condacts)*
 
 ***
 
@@ -821,6 +821,8 @@ Example:
 ## DRC virtual condacts
 
 DRC compiles these condacts depending the platform target/subtarget you use to maintain platform compatibility (ZX, C64, PC, MSX, PCW, etc).
+
+More info here: https://github.com/daad-adventure-writer/MALUVA/wiki
 
 For MSX2DAAD the equivalences are:
 
