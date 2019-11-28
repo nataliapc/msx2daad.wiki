@@ -52,7 +52,8 @@ The **vocabulary** section.
 Here you define the words that your adventure will understand. There are several rules in this section as:
 
 - Movement verbs must be numbered below or equal to 14.
-- Nouns below or equal to 20 can be used like verbs.
+- Nouns below or equal to 20 can be used like verbs (ex: `DROP`).
+- Take care about DAAD only recognize the first 5 characters of a word, so `ICONIZE` and `ICONIC` are the same word for DAAD.
 
 The format to create a new vocabulary entry is:
 
