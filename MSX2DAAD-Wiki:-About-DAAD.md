@@ -73,6 +73,8 @@ The games made with this parser were the following:
 | 1991 | [**Los Templos Sagrados**](http://wiki.caad.es/Los_Templos_Sagrados) (*The Sacred Temples*) |
 | 1992 | [**Chichen Itza**](http://wiki.caad.es/Chichen_Itz%C3%A1) |
 
+!["Aventuras AD" published adventures from rockersuke collection](images/coleccion_ad.jpg)
+
 ## System recovery
 
 After the closing of ***Adventuras AD***, about 20 years passed without knowing anything about the program, since the only surviving copies were, in principle, those of the winners of the contest, and those that could be found of them were on irretrievably damaged records.
