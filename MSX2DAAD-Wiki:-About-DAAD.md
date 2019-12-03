@@ -77,7 +77,24 @@ The games made with this parser were the following:
 
 ## System recovery
 
-After the closing of ***Adventuras AD***, about 20 years passed without knowing anything about the program, since the only surviving copies were, in principle, those of the winners of the contest, and those that could be found of them were on irretrievably damaged records.
+After the closing of ***Adventuras AD***, about 20 years passed without knowing anything about the program, since the only surviving copies were, in principle, those of the winners of the contest, and those that could be found, had irretrievably damaged records. These attempts were made by [***Carlos Sanchez "Uto"***](https://github.com/Utodev).
 
-Unexpectedly, among the material provided by ***Andrés Samudio*** to the ***Association of Users of Classical Computing*** ([*AUIC*](https://www.auic.es)) to exhibit at the ***Madrid Games Week 2013*** event, some records appeared, stored in his storage room for years, with most of the system conserved and in functional status, from which the ***DAAD*** could be fully recovered and made available to the public interested in its use or study after obtaining the author's express permission during the ***Valencia Va de Retro 2014*** event.
+Unexpectedly, among the material provided by ***Andrés Samudio*** to the ***Association of Users of Classical Computing*** ([*AUIC*](https://www.auic.es)) to exhibit at the ***Madrid Games Week 2013*** event, some records appeared, stored in his storage room for years, with most of the system conserved and in functional status (excepts *C64* binaries and some others), from which the ***DAAD*** could be almost fully recovered and made available to the public interested in its use or study after obtaining the author's express permission during the ***Valencia Va de Retro 2014*** event.
 
+#### Additions to the original article:
+
+You can read more about this first recovery history at blog [***"Linea Dura"*** (spanish)](https://lineadura.wordpress.com/2014/10/31/en-busca-del-parser-perdido).
+
+The disk recovery was done by [***Pedro Fernández***](), and many people of the CAAD association.
+
+After that, starting 2017, [***Stefan Vogt***](http://8bitgames.itch.io) did some collaboration projects with ***Tim Gilberts***, and in 2018 they decided to complete the missing parts of ***DAAD***, including the english interpreters and the sources templates, because most of the programs rescued in 2014 were just the spanish versions.
+
+They finally complete the system again and recover everything that was missing, even fixing old bugs and put new interpreters out.
+
+The *Atari ST*, *C64* and *PCW* interpreters (both spanish and english versions) were recompiled and added to the interpreters that was found at [***Samudio***](http://wiki.caad.es/Andr%C3%A9s_Samudio)'s disks.
+
+All this last work was supported by [***Pedro Fernández***](), which helped with all his knowledge acquired about **DAAD** since the first recovery.
+
+You can read more about this last **DAAD** recovery at the ***Classic Adventurer*** article [***"Raiders of the Lost Parser"*** (english)](http://classicadventurer.co.uk/pdf/04.pdf).
+
+***

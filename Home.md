@@ -21,9 +21,14 @@ You can download and learn about the 80's classic and restored interpreters, and
 - [[MSX2DAAD features & limits|MSX2DAAD-Wiki:-MSX2DAAD features-and-limits]]
 
 ### Tutorials:
-- [A DAAD tutorial for beginners](https://medium.com/@uto_dev/a-daad-tutorial-for-beginners-1-b2568ec4df05) (english tutorial by [Uto](https://github.com/utodev))
+- [A DAAD tutorial for beginners](https://medium.com/@uto_dev/a-daad-tutorial-for-beginners-1-b2568ec4df05) (*English tutorial by [Uto](https://github.com/utodev)*)
 
 ### Downloads:
 
 - [MSX2DAAD browse source code](https://github.com/nataliapc/msx2daad)
 - [MSX2DAAD binaries releases](https://github.com/nataliapc/msx2daad/releases)
+
+### Telegram groups and Forums:
+
+- [Retro Aventuras](https://t.me/RetroAventuras) (*Telegram invite link, Spanish*)
+- [8bit adventures](https://t.me/Advent8bit) (*Telegram invite link, English*)

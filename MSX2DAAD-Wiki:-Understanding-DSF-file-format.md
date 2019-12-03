@@ -4,6 +4,7 @@
 
 ## Index
 
+- [What is a DSF file](#what-is-a-dsf-file)
 - [Editors and Charset encoding](#editors-and-charset-encoding)
 - [The main sections](#the-main-sections)
 - [/CTL - Control section](#ctl)
@@ -16,6 +17,20 @@
 - [/OBJ - Objects section](#obj)
 - [/PRO - Processed section](#pro)
 - [/END](#end)
+
+***
+
+## What is a DSF file
+
+A **DSF** file is the source where we create our adventure before the creation of the final **DDB** compiled database.
+
+Basically a **DSF** (and the resulting **DDB**) file is a database containing the messages, vocabulary, and actions that compound our adventure, also the orders "tree" to manage game action.
+
+**DAAD** works by writing in a **DSF** text file the adventure in a format of condacts very similar to **PAWS**, although without some of its automatic mechanisms (leaving in the author hands to reproduce them on their own and adding a larger dose of *"freedom"* in exchange for *"greater effort"*).
+
+This file is processed through a compiler, executed from command line, and is transformed into a **DDB** database that, depending on the parameters used, would be specific to each of the different platforms supported (*ZX, CPC, MSX, etc...*).
+
+The **DDB** database would be copied to a compliant disk where it must be interpreted by an executable program, defined as *"interpreter"*, also specific to each system to produce the final adventure game.
 
 ***
 
