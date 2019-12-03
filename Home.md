@@ -1,10 +1,14 @@
 # MSX2DAAD Wiki Home
 
-This project is a DAAD interpreter created from scratch for MSX2/MSX2+ systems and using the graphical capabilities of this machines.
+This project is a DAAD interpreter created from scratch for MSX2/MSX2+ systems and using the graphical capabilities of these machines.
 
 DAAD is a multi-machine and multi-graphics adventure writer, enabling you to target a broad range of 8-bit and 16-bit systems.
 
-You can see and download the classic interpreters and development environment [here](https://github.com/daad-adventure-writer/daad).
+The 80's classic interpreters supported [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), [Amstrad CPC](https://en.wikipedia.org/wiki/Amstrad_CPC), [Commodore 64](https://en.wikipedia.org/wiki/Commodore_64), [MSX](https://en.wikipedia.org/wiki/MSX), [Amstrad PCW](https://en.wikipedia.org/wiki/Amstrad_PCW), [Atari ST](https://en.wikipedia.org/wiki/Atari_ST), [Amiga](https://en.wikipedia.org/wiki/Amiga) and [PC](https://en.wikipedia.org/wiki/IBM_PC_compatible).
+
+Now, with **MSX2DAAD**, the [MSX2](https://www.msx.org/wiki/MSX2) systems are supported too!
+
+You can download and learn about the 80's classic and restored interpreters, and development environments, [here](https://github.com/daad-adventure-writer/daad).
 
 ***
 
@@ -21,5 +25,5 @@ You can see and download the classic interpreters and development environment [h
 
 ### Downloads:
 
-- [MSX2DAAD source code](https://github.com/nataliapc/msx2daad)
+- [MSX2DAAD browse source code](https://github.com/nataliapc/msx2daad)
 - [MSX2DAAD binaries releases](https://github.com/nataliapc/msx2daad/releases)
