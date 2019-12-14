@@ -541,14 +541,14 @@ Prints a carriage return/line feed.
 #### MES mesno
 
 Prints Message mesno.  
-With DRC you can also use the syntax:
+With [DRC](https://github.com/daad-adventure-writer/DRC/wiki) you can also use the syntax:
 
 	MES "This is a message"
 
 #### MESSAGE mesno
 
 Prints Message mesno., then carries out a NEWLINE action.  
-With DRC you can also use the syntax:
+With [DRC](https://github.com/daad-adventure-writer/DRC/wiki) you can also use the syntax:
 
 	MESSAGE "This is a message"
 
@@ -822,7 +822,9 @@ Example:
 
 DRC compiles these condacts depending the platform target/subtarget you use to maintain platform compatibility (ZX, C64, PC, MSX, PCW, etc).
 
-More info here: https://github.com/daad-adventure-writer/MALUVA/wiki
+More info here:
+https://github.com/daad-adventure-writer/MALUVA/wiki  
+https://github.com/daad-adventure-writer/DRC/wiki  
 
 For MSX2DAAD the equivalences are:
 

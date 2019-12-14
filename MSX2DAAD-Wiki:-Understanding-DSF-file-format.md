@@ -22,7 +22,7 @@
 
 ## What is a DSF file
 
-A **DSF** file is the source where we create our adventure before the creation of the final **DDB** compiled database.
+A **DSF** file is the source where we create our adventure before the creation of the final **DDB** compiled database. Is used by the new [**DRC**](https://github.com/daad-adventure-writer/DRC/wiki) compiler.
 
 Basically a **DSF** (and the resulting **DDB**) file is a database containing the messages, vocabulary, and actions that compound our adventure, also the orders "tree" to manage game action.
 
@@ -111,7 +111,7 @@ These messages can be shown using the `MES` or `MESSAGE` condacts:
 
 `MESSAGE 0`
 
-Using **DRC** you have an aditional way to show messages in **/PRO** sections that is not possible using the classic compiler:
+Using [**DRC**](https://github.com/daad-adventure-writer/DRC/wiki) you have an aditional way to show messages in **/PRO** sections that is not possible using the classic compiler:
 
 `MESSAGE "You jump the crevice and..."`
 `MES "This text is without carriage."`
@@ -207,11 +207,13 @@ Write the system message `"I didn't understand"` when an unknown sentence is fou
 
 #### /PRO 3
 
-If not dark, enumerate the objects at current location.
+Is called after the localization player is changed. Can be used to add conditional text descriptions to the location texts after them.
+
+At the template, if not dark, enumerate the objects at current location.
 
 #### /PRO 4
 
-Can be used to add conditional text descriptions to the location texts after them.
+Is called after each turn or player action.
 
 #### /PRO 5
 

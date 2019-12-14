@@ -4,14 +4,14 @@
 
 ## About DRC
 
-**DRC** is the new **DAAD** compiler. **DRC** stands for *"DAAD Reborn Compiler"* and it has two parts:
+[**DRC**](https://github.com/daad-adventure-writer/DRC/wiki) is the new **DAAD** compiler. **DRC** stands for *"DAAD Reborn Compiler"* and it has two parts:
 
 - **DRF:** The front-end, which takes a ***.DSF*** file (**D**AAD **S**ource **F**ile), a format very similar to the original ***.SCE*** but not the same, and generates a **.json** file which contains all the information of the game.
 
 - **DRB:** The back-end, which takes the **.json** file and generates the **.DDB** file.
 
-You can download it from:  
-[https://github.com/daad-adventure-writer/DRC](https://github.com/daad-adventure-writer/DRC) 
+You can download it and get more info about from:  
+https://github.com/daad-adventure-writer/DRC/wiki
 
 ## Why use DRC
 
