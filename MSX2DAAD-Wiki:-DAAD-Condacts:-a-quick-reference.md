@@ -729,11 +729,11 @@ MSX2 Note: Not supported at this momment.
 #### SFX value1 value2
 
 This is a second EXTERN type action designed for Sound Effects extensions.  
-e.g. It has a 'default' function which allows value 'value1' to be written to register 'value2' of the sound chip on 8 bit machines. This can be changed with #sfx or through linking - see the machine details and extern section for specifics.
+e.g. It has a 'default' function which allows value 'value1' to be written to register 'value2' of the sound chip on 8 bits machines. This can be changed with #sfx or through linking - see the machine details and extern section for specifics.
 
 #### GFX pa routine
 
-An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16bit it is used to implement the screen switching facilities. This can be changed with #gfx or through linking. See the machine details and extern section for specifics.
+An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16 bits and MSX2 (8 bits machine) it is used to implement the screen switching facilities. This can be changed with #gfx or through linking. See the machine details and extern section for specifics.
 
 | Routine | Description |	MSX2 | PC | Amiga | AtariST |
 | :---: | :--- | :--- | :---: | :---: | :---: |
