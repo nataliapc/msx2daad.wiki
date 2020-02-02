@@ -735,19 +735,19 @@ e.g. It has a 'default' function which allows value 'value1' to be written to re
 
 An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16bit it is used to implement the screen switching facilities. This can be changed with #gfx or through linking. See the machine details and extern section for specifics.
 
-| Routine | Description |	
-| :---: | :--- |
-| 0 | Back->Phys |
-| 1 | Phys->Back |
-| 2 | SWAP (Phys<>Back) (In CGA this is a bit rough...) |
-| 3 | Graphics Write to Phys |
-| 4 | Graphics Write to Back |
-| 5 | Clear Phys |
-| 6 | Clear Back |
-| 7 | Text Write to Phys -ST only- |
-| 8 | Text Write to Back -ST only- |
-| 9 | Set Palette value (Value is offset of 4 flag data block containing Num,Red,Green,Blue. RGB values are 0-255 |
-| 10 | Read Palette value (Value is offset of 4 flag data block) |
+| Routine | Description |	MSX2 | PC | Amiga | AtariST |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| 0 | Back->Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| 1 | Phys->Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 2 | SWAP (Phys<>Back) (In CGA this is a bit rough...) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 3 | Graphics Write to Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 4 | Graphics Write to Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 5 | Clear Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 6 | Clear Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 7 | Text Write to Phys -ST only- | :x: | :x: | :x: | :heavy_check_mark: |
+| 8 | Text Write to Back -ST only- | :x: | :x: | :x: | :heavy_check_mark: |
+| 9 | Set Palette value (Value is offset of 4 flag data block containing Num,Red,Green,Blue. RGB values are 0-255 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 10 | Read Palette value (Value is offset of 4 flag data block) | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 *N.B.:* SWAP in CGA is so slow as it uses the processor, there is no real page switching so you may want to code for that special case (ScMode=4)
 
