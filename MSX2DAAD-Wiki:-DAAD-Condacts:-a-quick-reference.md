@@ -731,15 +731,15 @@ MSX2 Note: Not supported at this momment.
 This is a second EXTERN type action designed for Sound Effects extensions.  
 e.g. It has a 'default' function which allows value 'value1' to be written to register 'value2' of the sound chip on 8 bits machines. This can be changed with #sfx or through linking - see the machine details and extern section for specifics.
 
-#### GFX pa routine
+#### GFX param routine
 
 An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16 bits and MSX2 (8 bits machine) it is used to implement the screen switching facilities. This can be changed with #gfx or through linking. See the machine details and extern section for specifics.
 
 | Routine | Description |	MSX2 | PC | Amiga | AtariST |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| 0 | Back->Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| 1 | Phys->Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 2 | SWAP (Phys<>Back) (In CGA this is a bit rough...) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 0 | Copy&nbsp;Back->Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| 1 | Copy&nbsp;Phys->Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 2 | Swap (Phys<>Back) (In CGA this is a bit rough...) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 3 | Graphics Write to Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 4 | Graphics Write to Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 5 | Clear Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -748,10 +748,14 @@ An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16 bit
 | 8 | Text Write to Back -ST only- | :x: | :x: | :x: | :heavy_check_mark: |
 | 9 | Set Palette value (Value is offset of 4 flag data block containing Num,Red,Green,Blue. RGB values are 0-255 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 10 | Read Palette value (Value is offset of 4 flag data block) | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| 128 | Copy&nbsp;current Window Back->Phys | :heavy_check_mark: | :x: | :x: | :x: |
+| 129 | Copy&nbsp;current Window Phys->Back | :heavy_check_mark: | :x: | :x: | :x: |
 
 *N.B.:* SWAP in CGA is so slow as it uses the processor, there is no real page switching so you may want to code for that special case (ScMode=4)
 
-Routines 9 and 10 use the first GFX parameter 'pa' to point at a four flag data block:
+Routines 128 and above are extended and exclusive for MSX2.
+
+Routines 9 and 10 use the first GFX parameter 'param' to point at a four flag data block:
 
 | flag&nbsp;offset | Content |
 | :---: | :--- |
