@@ -31,6 +31,10 @@
 
 ***
 
+#### Advice:
+
+> This document uses DRC compiler syntax (`@param`). The original 1991 Manual uses DC syntax (`[param]`).
+
 ## Conditions of player locations
 
 #### AT locno
@@ -330,7 +334,7 @@ i.e. The player is more likely to be trying to REMOVE a worn object than one tha
 
 Either way actions NEWTEXT & DONE are performed.
 
-#### AUTOP
+#### AUTOP locno.
 
 A search for the object number represented by Noun(Adjective)1 is made in the object definition section in order of location priority; carried, worn, here.  
 
@@ -338,7 +342,7 @@ i.e. The player is more likely to be trying to PUT a carried object inside anoth
 
 Either way actions NEWTEXT & DONE are performed.
 
-#### AUTOT
+#### AUTOT locno.
 
 A search for the object number represented by Noun(Adjective)1 is made in the object definition section in order of location priority; in container, carried, worn, here.
 
@@ -653,7 +657,7 @@ This powerful action transfers the attention of DAAD to the specified Process ta
 
 Will restart the currently executing table, allowing.
 
-#### DOALL
+#### DOALL locno+
 
 Another powerful action which allows the implementation 'ALL' type command.
 
