@@ -748,8 +748,8 @@ An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16 bit
 | 4 | Graphics Write to Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 5 | Clear Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 6 | Clear Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 7 | Text Write to Phys -ST only- | :x: | :x: | :x: | :heavy_check_mark: |
-| 8 | Text Write to Back -ST only- | :x: | :x: | :x: | :heavy_check_mark: |
+| 7 | Text Write to Phys | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |
+| 8 | Text Write to Back | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |
 | 9 | Set Palette value (Value is offset of 4 flag data block containing Num,Red,Green,Blue. RGB values are 0-255 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 10 | Read Palette value (Value is offset of 4 flag data block) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | 128 | Copy&nbsp;current Window Back->Phys | :heavy_check_mark: | :x: | :x: | :x: |
