@@ -4,36 +4,88 @@
 
 # Index
 
-- [Conditions of player locations](#conditions-of-player-locations) *(4 condacts)*
-- [Conditions of object locations](#conditions-of-object-locations) *(8 condacts)*
-- [Conditions for values/flags comparation](#conditions-for-valuesflags-comparation) *(10 condacts)*
-- [Conditions to check logical sentence](#conditions-to-check-logical-sentence) *(5 condacts)*
-- [Conditions for random](#conditions-for-random) *(1 condacts)*
-- [Conditions for sub-process success/fail](#conditions-for-sub-process-successfail) *(2 condacts)*
-- [Conditions for object attributes](#conditions-for-object-attributes) *(2 condacts)*
-- [Conditions for player interaction](#conditions-for-player-interaction) *(2 condacts)*
-- [Actions for object position manipulation](#actions-for-object-position-manipulation) *(20 condacts)*
-- [Actions for object in flags manipulation](#actions-for-object-in-flags-manipulation) *(5 condacts)*
-- [Actions to manipulate flags](#actions-to-manipulate-flags) *(11 condacts)*
-- [Actions to manipulate player flags](#actions-to-manipulate-player-flags) *(3 condacts)*
-- [Actions for screen mode/format flags](#actions-for-screen-modeformat-flags) *(3 condacts)*
-- [Actions for screen control and output](#actions-for-screen-control-and-output) *(20 condacts)*
-- [Actions for listing objects](#actions-for-listing-objects) *(2 condacts)*
-- [Actions for current game state save/load](#actions-for-current-game-state-saveload) *(4 condacts)*
-- [Actions to pause game](#actions-to-pause-game) *(2 condacts)*
-- [Actions to control the parse](#actions-to-control-the-parse) *(3 condacts)*
-- [Actions for flow control](#actions-for-flow-control) *(7 condacts)*
-- [Actions for exit tables](#actions-for-exit-tables) *(3 condacts)*
-- [Actions to call external routines](#actions-to-call-external-routines) *(4 condacts)*
-- [Actions to show pictures](#actions-to-show-pictures) *(2 condacts)*
-- [Actions miscellaneous](#actions-miscellaneous) *(2 condacts)*
-- [New DRC virtual condacts](#drc-virtual-condacts) *(8 condacts)*
+## [Conditions of player locations](#conditions-of-player-locations) *(4 condacts)*
+_[AT](#at-locno) | [NOTAT](#notat-locno) | [ATGT](#atgt-locno) | [ATLT](#atlt-locno)_
+
+## [Conditions of object locations](#conditions-of-object-locations) *(8 condacts)*
+_[PRESENT](#present-objno) | [ABSENT](#absent-objno) | [WORN](#worn-objno) | [NOTWORN](#notworn-objno) | [CARRIED](#carried-objno) | [NOTCARR](#notcarr-objno) | [ISAT](#isat-objno-locno) | [ISNOTAT](#isnotat-objno-locno)_
+
+## [Conditions for values/flags comparation](#conditions-for-valuesflags-comparation) *(10 condacts)*
+_[ZERO](#zero-flagno) | [NOTZERO](#notzero-flagno) | [EQ](#eq-flagno-value) | [NOTEQ](#noteq-flagno-value) | [GT](#gt-flagno-value) | [LT](#lt-flagno-value) | [SAME](#same-flag1-flag2) | [NOTSAME](#notsame-flag1-flag2) | [BIGGER](#bigger-flag1-flag2) | [SMALLER](#smaller-flag1-flag2)_
+
+## [Conditions to check logical sentence](#conditions-to-check-logical-sentence) *(5 condacts)*
+_[ADJECT1](#adject1-word) | [ADVERB](#adverb-word) | [PREP](#prep-word) | [NOUN2](#noun2-word) | [ADJECT2](#adject2-word)_
+
+## [Conditions for random](#conditions-for-random) *(1 condacts)*
+_[CHANCE](#chance-percent)_
+
+## [Conditions for sub-process success/fail](#conditions-for-sub-process-successfail) *(2 condacts)*
+_[ISDONE](#isdone) | [ISNDONE](#isndone)_
+
+## [Conditions for object attributes](#conditions-for-object-attributes) *(2 condacts)*
+_[HASAT](#hasat-value) | [HASNAT](#hasnat-value)_
+
+## [Conditions for player interaction](#conditions-for-player-interaction) *(2 condacts)*
+_[INKEY](#inkey) | [QUIT](#quit)_
+
+## [Actions for object position manipulation](#actions-for-object-position-manipulation) *(20 condacts)*
+_[GET](#get-objno) | [DROP](#drop-objno) | [WEAR](#wear-objno) | [REMOVE](#remove-objno) | [CREATE](#create-objno) | [DESTROY](#destroy-objno) | [SWAP](#swap-objno1-objno2) | [PLACE](#place-objno-locno) | [PUTO](#puto-locno) | [PUTIN](#putin-objno-locno) | [TAKEOUT](#takeout-objno-locno) | [DROPALL](#dropall) | [AUTOG](#autog) | [AUTOD](#autod) | [AUTOW](#autow) | [AUTOR](#autor) | [AUTOP](#autop-locno) | [AUTOT](#autot-locno) | [COPYOO](#copyoo-objno1-objno2) | [RESET](#reset)_
+
+## [Actions for object in flags manipulation](#actions-for-object-in-flags-manipulation) *(5 condacts)*
+_[COPYOF](#copyof-objno-flagno) | [COPYFO](#copyfo-flagno-objno) | [WHATO](#whato) | [SETCO](#setco-objno) | [WEIGH](#weigh-objno-flagno)_
+
+## [Actions to manipulate flags](#actions-to-manipulate-flags) *(11 condacts)*
+_[SET](#set-flagno) | [CLEAR](#clear-flagno) | [LET](#let-flagno-value) | [PLUS](#plus-flagno-value) | [MINUS](#minus-flagno-value) | [ADD](#add-flagno1-flagno2) | [SUB](#sub-flagno1-flagno2) | [COPYFF](#copyff-flagno1-flagno2) | [COPYBF](#copybf-flagno1-flagno2) | [RANDOM](#random-flagno) | [MOVE](#move-flagno)_
+
+## [Actions to manipulate player flags](#actions-to-manipulate-player-flags) *(3 condacts)*
+_[GOTO](#goto-locno) | [WEIGHT](#weight-flagno) | [ABILITY](#ability-value1-value2)_
+
+## [Actions for screen mode/format flags](#actions-for-screen-modeformat-flags) *(3 condacts)*
+_[MODE](#mode-option) | [INPUT](#input-stream-option) | [TIME](#time-duration-option)_
+
+## [Actions for screen control and output](#actions-for-screen-control-and-output) *(20 condacts)*
+_[WINDOW](#window-window) | [WINAT](#winat-line-col) | [WINSIZE](#winsize-height-width) | [CENTRE](#centre) | [CLS](#cls) | [SAVEAT](#saveat) | [BACKAT](#backat) | [PAPER](#paper-colour) | [INK](#ink-colour) | [BORDER](#border-colour) | [PRINTAT](#printat-line-col) | [TAB](#tab-col) | [SPACE](#space) | [NEWLINE](#newline) | [MES](#mes-mesno) | [MESSAGE](#message-mesno) | [SYSMESS](#sysmess-sysno) | [DESC](#desc-locno) | [PRINT](#print-flagno) | [DPRINT](#dprint-flagno)_
+
+## [Actions for listing objects](#actions-for-listing-objects) *(2 condacts)*
+_[LISTOBJ](#listobj) | [LISTAT](#listat-locno)_
+
+## [Actions for current game state save/load](#actions-for-current-game-state-saveload) *(4 condacts)*
+_[SAVE](#save-opt) | [LOAD](#load-opt) | [RAMSAVE](#ramsave) | [RAMLOAD](#ramload)_
+
+## [Actions to pause game](#actions-to-pause-game) *(2 condacts)*
+_[ANYKEY](#anykey) | [PAUSE](#pause-value)_
+
+## [Actions to control the parse](#actions-to-control-the-parse) *(3 condacts)*
+_[PARSE](#parse-n) | [NEWTEXT](#newtext) | [SYNONYM](#synonym-verb-noun)_
+
+## [Actions for flow control](#actions-for-flow-control) *(7 condacts)*
+_[PROCESS](#process-procno) | [REDO](#redo) | [DOALL](#doall-locno) | [SKIP](#skip-distance) | [RESTART](#restart) | [END](#end) | [EXIT](#exit-value)_
+
+## [Actions for exit tables](#actions-for-exit-tables) *(3 condacts)*
+_[DONE](#done) | [NOTDONE](#notdone) | [OK](#ok)_
+
+## [Actions to call external routines](#actions-to-call-external-routines) *(4 condacts)*
+_[EXTERN](#extern-value-routine) | [CALL](#call-address) | [SFX](#sfx-value1-value2) | [GFX](#gfx-param-routine)_
+
+## [Actions to show pictures](#actions-to-show-pictures) *(2 condacts)*
+_[PICTURE](#picture-picno) | [DISPLAY](#display-value)_
+
+## [Actions miscellaneous](#actions-miscellaneous) *(2 condacts)*
+_[MOUSE](#mouse-option) | [BEEP](#beep-length-tone)_
+
+## [New DRC virtual condacts](#drc-virtual-condacts) *(8 condacts)*
+_[XPICTURE](#xpicture-picno) | [XMESSAGE](#xmessage) | [XMES](#xmes) | [XLOAD](#xload-opt) | [XSAVE](#xsave-opt) | [XBEEP](#xbeep-length-tone) | [XPLAY](#xplay-mmlstring) | [XPART](#xpart-num)_
+
+## [DAAD V3 native condacts](#daad-v3-native-condacts) *(3 condacts)*
+_[XMES](#xmes-v3-lsb-msb) | [INDIR](#indir-flagno) | [SETAT](#setat-value-operation)_
 
 ***
 
 #### Advice:
 
 > This document uses DRC compiler syntax (`@param`). The original 1991 Manual uses DC syntax (`[param]`).
+>
+> **MSX2DAAD v3.0.0** supports both **DAAD V2** and **DAAD V3** DDB databases (when built with `-DDAADV3`, the default). The runtime auto-detects the DDB version. Sections marked **V3 only** apply exclusively to V3 databases; **V2 only** sections describe legacy behaviour kept for compatibility. Anything not tagged is identical for both.
 
 ## Conditions of player locations
 
@@ -157,6 +209,10 @@ Succeeds if the second noun in the current LS is word.
 
 Succeeds if the second noun's adjective in the current LS is word.
 
+> **Parser note (MSX2DAAD v3.0.0)**: the parser now uses PCDAAD's *"first empty slot"* strategy when filling adjective slots, so sentences like `GET RED LAMP FROM RED BOX` no longer drop the second adjective.
+>
+> **Spanish enclitic pronouns** (`-LO/-LA/-LOS/-LAS`) are recognised when appended to a verb that is **6 chars or longer** (the verb is matched first, then the suffix is detected and a virtual `PRONOUN` token is injected). Verbs of **5 chars or less** require explicit vocabulary synonyms per DAAD 1991 manual §4.4.1. To suppress this for 5-char verbs that legitimately end in `-LA/-LO` (e.g. `HABLA`, `FALLA`), see flag 53 / `F53_NOPRONOUN` below (V3 only, restricted to verbs with id ≥ 240).
+
 ***
 
 ## Conditions for random
@@ -185,6 +241,8 @@ Succeeds if the last table ended without doing anything or with a NOTDONE action
 #### HASAT value
 
 Checks the attribute specified by value is set. 0-15 are the object attributes for the current object. There are also several attribute numbers specified as symbols in SYMBOLS.SCE which check certain parts of the DAAD system flags.
+
+> **V3 only**: when `F53_ALTFLAGS` is set in flag 53, `HASAT`/`HASNAT` read from the **alternate** attribute bank (flags 60-91) instead of the standard one anchored at flag 59. See the [Flag 53 bitmasks](#daad-v3--flag-53-bitmasks-foflags) reference and [`SETAT`](#setat-value-operation) for the matching writer.
 
 #### HASNAT value
 
@@ -620,6 +678,8 @@ SM16 ("Press any key to continue") is printed and the keyboard is scanned until 
 
 Pauses for value/50 secs. However, if value is zero then the pause is for 256/50 secs.
 
+> **V3 only**: `PAUSE 0` no longer pauses for 256/50 secs — instead it blocks waiting for a key, behaving like a `GETKEY` (the pressed key is stored in flag 60 / fKey1 and flag 61 / fKey2 is cleared).
+
 ***
 
 ## Actions to control the parse
@@ -644,6 +704,16 @@ Substitutes the given verb and noun in the LS. Nullword (Usually '_') can be use
 	> LIGHT    MATCH      ....                 ; Actions...
 
 will switch the LS into a standard format for several different entries. Allowing only one to deal with the actual actions.
+
+> **V2 only**: `SYNONYM` implicitly performs a `DONE` after the substitution (the entry is terminated).
+>
+> **V3 only**: `SYNONYM` does **not** mark `DONE` (per V3 spec §7) — execution continues with the next condact in the entry. This enables the classic V3 inventory shortcut:
+>
+> ```
+> > GET   ALL    SYNONYM COGER TODO
+>                ISDONE
+>                ; ...rest of the entry runs in V2, is skipped in V3
+> ```
 
 ***
 
@@ -717,12 +787,15 @@ MSX2 Note: this target machine emulates Maluva Extern functions and can't add cu
 
 Maluva Extern supported function are:
 
-| Condact | Description |
-| :--- | :--- |
-| XPICTURE | Load Raster Graphic |
-| XSAVE | Save Game on disk |
-| XLOAD | Load Game on disk |
-| XMES | Print a external message |
+| Routine | Condact | Description |
+| :---: | :--- | :--- |
+| 0 | XPICTURE | Load Raster Graphic |
+| 1 | XSAVE | Save Game on disk |
+| 2 | XLOAD | Load Game on disk |
+| 3 | XMES | Print an external message from `TEXTS.XDB` |
+| 7 | XUNDONE | Clear the internal `isDone` flag |
+
+> **V3 only**: the entire `EXTERN` dispatch is a **no-op** (V3 spec §6 deprecates MALUVA externs as engine-level). V3 adventures must use the native [`XMES`](#xmes-v3-lsb-msb) condact (number 120) to read external texts; for save/load there is no V3-native replacement and `EXTERN` simply does nothing on V3 DDBs.
 
 #### CALL address
 
@@ -741,19 +814,28 @@ An EXTERN which is meant to deal with any graphics extensions to DAAD. On 16 bit
 
 | Routine | Description |	MSX2 | PC | Amiga | AtariST |
 | :---: | :--- | :--- | :---: | :---: | :---: |
-| 0 | Copy&nbsp;Back->Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| 1 | Copy&nbsp;Phys->Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 2 | Swap (Phys<>Back) (In CGA this is a bit rough...) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 3 | Graphics Write to Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 4 | Graphics Write to Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 5 | Clear Phys | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 6 | Clear Back | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 7 | Text Write to Phys | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |
-| 8 | Text Write to Back | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |
-| 9 | Set Palette value (Value is offset of 4 flag data block containing Num,Red,Green,Blue. RGB values are 0-255 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 10 | Read Palette value (Value is offset of 4 flag data block) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| 128 | Copy&nbsp;current Window Back->Phys | :heavy_check_mark: | :x: | :x: | :x: |
-| 129 | Copy&nbsp;current Window Phys->Back | :heavy_check_mark: | :x: | :x: | :x: |
+| 0 | Copy&nbsp;Back->Phys | ✅ | ✅ | ✅ | ✅|
+| 1 | Copy&nbsp;Phys->Back | ✅ | ✅ | ✅ | ✅ |
+| 2 | Swap (Phys<>Back) (In CGA this is a bit rough...) | ✅ | ✅ | ✅ | ✅ |
+| 3 | Graphics Write to Phys | ✅ | ✅ | ✅ | ✅ |
+| 4 | Graphics Write to Back | ✅ | ✅ | ✅ | ✅ |
+| 5 | Clear Phys | ✅ | ✅ | ✅ | ✅ |
+| 6 | Clear Back | ✅ | ✅ | ✅ | ✅ |
+| 7 | Text Write to Phys | ✅ | ❌ | ❌ | ✅ |
+| 8 | Text Write to Back | ✅ | ❌ | ❌ | ✅ |
+| 9 | Set Palette value (Value is offset of 4 flag data block containing Num,Red,Green,Blue. RGB values are 0-255 | ✅ | ✅ | ✅ | ✅ |
+| 10 | Read Palette value (Value is offset of 4 flag data block) | ✅ | ✅ | ✅ | ✅ |
+| 11 | Color cycling start | ❌ | ✅ | ❌ | ❌ |
+| 12 | Color cycling stop  | ❌ | ✅ | ❌ | ❌ |
+| 13 | Play animation (until key press) | ❌ | ✅ *(PCDOS/jDAAD)* | ❌ | ❌ |
+| 14 | Loop animation (until key press) | ❌ | ✅ *(PCDOS/jDAAD)* | ❌ | ❌ |
+| 128 | Copy&nbsp;current Window Back->Phys | ✅ | ❌ | ❌ | ❌ |
+| 129 | Copy&nbsp;current Window Phys->Back | ✅ | ❌ | ❌ | ❌ |
+
+> **MSX2DAAD v3.0.0 GFX notes:**
+> * Routines **7 / 8** (Text Write to Phys / Back) are now fully implemented on MSX2 across SC5/6/7/8/10/12: they redirect every text-writing path (character print, scroll, clear window/line) symmetrically to routines 3/4 for graphics.
+> * Routines **9 / 10** (Set/Get Palette) work on the paletted modes SC5/6/7/8 (GRB332/GRB333). On SC12 they are a no-op (fixed YJK colour space, no palette).
+> * Routines **11-14** (color cycling and animation playback) are reserved for MSX2/jDAAD parity but **not implemented**; calling them is a no-op.
 
 *N.B.:* SWAP in CGA is so slow as it uses the processor, there is no real page switching so you may want to code for that special case (ScMode=4)
 
@@ -761,12 +843,12 @@ Routines 128 and above are extended and exclusive for MSX2.
 
 Routines 9 and 10 use the first GFX parameter 'param' to point at a four flag data block:
 
-| flag&nbsp;offset | Content |
-| :---: | :--- |
-| 0 | palette no |
-| 1 | RED 0-255 |
-| 2 | GREEN 0-255 |
-| 3 | BLUE 0-255 |
+| flag offset | Content | PC bits | Amiga bits | AtariST bits | MSX2 bits | MSX2 SCR 8 bits |
+| :---------------:| :------ | :------ | :------ | :------ | :------ | :------ |
+| 0 | palette no  | - | - | - | - | - |
+| 1 | RED 0-255   | 6 | 4 | 3 | 3 | 3 |
+| 2 | GREEN 0-255 | 6 | 4 | 3 | 3 | 3 |
+| 3 | BLUE 0-255  | 6 | 4 | 3 | 3 | 2 |
 
 Note that most machines only use the most significant bits. E.g PC the top 6, ST (and MSX2) the top 3 and Amiga the top 4! This system allows the same numbers to represent the same colours in each machine.
 
@@ -906,3 +988,57 @@ Equivalent to Maluva extern call:
 Is not implemented/used in MSX2DAAD.
 
 ***
+
+## DAAD V3 native condacts
+
+These three condacts were introduced by **DAAD V3** and replace the equivalent MALUVA-based mechanisms used in V2. They occupy slots 120, 122 and 124 of the dispatch table — slots that were `XUNDONE`-style placeholders in V2. **MSX2DAAD v3.0.0** implements them when the engine is compiled with `-DDAADV3` (the default). On a V2 DDB they are inert (each one consumes its arguments and returns).
+
+#### XMES_V3 lsb msb
+
+> **V3 only** — condact number 120, native external-text printer.
+
+Prints a message from the external `TEXTS.XDB` file using a **16-bit absolute offset** built from the two byte arguments (`offset = lsb | (msb << 8)`). Functionally equivalent to the V2 MALUVA call `EXTERN offset 3` but encoded as a single condact and not routed through the EXTERN dispatch.
+
+In DRC sources you simply write `XMES "Some external text"` and the compiler emits this condact for V3 targets (it falls back to `EXTERN n 3` for V2 targets).
+
+#### INDIR flagno
+
+> **V3 only** — condact number 122.
+
+Run-time indirection: patches `flags[flagno]` into the **second argument byte of the next condact**, modifying the in-memory DDB. This lets a single hand-coded entry parameterise *the second operand* of any condact at runtime — useful when the standard `@` indirection (which always targets the first argument) is not enough. The change is destructive on the RAM copy of the DDB; subsequent re-execution of the entry will see the patched value until another `INDIR` overwrites it.
+
+#### SETAT value operation
+
+> **V3 only** — condact number 124.
+
+Sets, clears or toggles a single bit of an attribute in the current object's attribute bank, where the bank is selected by `F53_ALTFLAGS`:
+
+| `F53_ALTFLAGS` | Attribute base flag |
+| :--- | :--- |
+| 0 (default) | 59 (standard attributes 0-15) |
+| 1 (set) | 91 (alternate attributes 60-91) |
+
+`value` is the attribute index (0-15). `operation AND 3`:
+
+| operation | Effect |
+| :---: | :--- |
+| 0 | Clear the bit |
+| 1 | Set the bit |
+| 2 / 3 | Toggle the bit |
+
+***
+
+## DAAD V3 — Flag 53 bitmasks (`fOFlags`)
+
+> **V3 only.** In V2, flag 53 only carries the legacy `HAS_LISTED` (bit 7). V3 reuses the lower bits to expose new parser/object semantics:
+
+| Bit | Mask | Symbolic name | Meaning |
+| :---: | :---: | :--- | :--- |
+| 0 | 1 | `F53_DOALLNONE` | Set by `DOALL` when no eligible objects were found in the location range |
+| 1 | 2 | `F53_ALTFLAGS` | Use alternate attribute bank (flags 60-91) for `HASAT`/`HASNAT`/`SETAT` |
+| 2 | 4 | `F53_NOPRONOUN` | Suppress Spanish enclitic pronoun injection for verbs with id ≥ 240 |
+| 4 | 16 | `F53_PREPFIRST` | A preposition was parsed **before** Noun1 (i.e. preposition-led sentence) |
+| 5 | 32 | `F53_UNRECWRD` | An unknown word appeared **after** the verb in the current LS |
+| 7 | 128 | `HAS_LISTED` | (V2+V3) Internal: location's listed-objects flag — set by `LISTOBJ` |
+
+Bits 4 (`F53_PREPFIRST`) and 5 (`F53_UNRECWRD`) are **cleared automatically** at the start of each new logical sentence; the rest must be managed by the adventure code.

@@ -24,6 +24,9 @@
 
 A **DSF** file is the source where we create our adventure before the creation of the final **DDB** compiled database. Is used by the new [**DRC**](https://github.com/daad-adventure-writer/DRC/wiki) compiler.
 
+> **DAAD V2 vs V3 note (MSX2DAAD v3.0.0):**
+> The same DSF source can be compiled to either a **V2** or a **V3** DDB depending on the DRC target. MSX2DAAD v3.0.0 runs both transparently (it auto-detects the DDB version at load time). V3 adds three native condacts (`XMES`, `INDIR`, `SETAT`), reuses the lower bits of flag 53 for new parser/object semantics, and changes the behaviour of `PAUSE 0`, `SYNONYM` and `EXTERN`. See the [V3 sections in the condacts reference](MSX2DAAD-Wiki:-DAAD-Condacts:-a-quick-reference#daad-v3-native-condacts) for the complete list.
+
 Basically a **DSF** (and the resulting **DDB**) file is a database containing the messages, vocabulary, and actions that compound our adventure, also the orders "tree" to manage game action.
 
 **DAAD** works by writing in a **DSF** text file the adventure in a format of condacts very similar to **PAWS**, although without some of its automatic mechanisms (leaving in the author hands to reproduce them on their own and adding a larger dose of *"freedom"* in exchange for *"greater effort"*).
@@ -69,6 +72,7 @@ Here you define the words that your adventure will understand. There are several
 - Movement verbs must be numbered below or equal to 14.
 - Nouns below or equal to 20 can be used like verbs (ex: `DROP`).
 - Take care about DAAD only recognize the first 5 characters of a word, so `ICONIZE` and `ICONIC` are the same word for DAAD.
+- *Spanish only*: verbs **6 chars or longer** trigger the enclitic-pronoun parser (`COGERLO`, `DAMELA`, etc. are split into a verb + virtual `PRONOUN` token). Verbs of 5 chars or less that legitimately end in `-LO`/`-LA` (e.g. `HABLA`, `FALLA`) collide with this rule; in **V3** you can opt out per verb by giving them an id ≥ 240 and setting bit 2 of flag 53 (`F53_NOPRONOUN`). In V2 the only workaround is to alias them via vocabulary synonyms.
 
 The format to create a new vocabulary entry is:
 
@@ -243,6 +247,8 @@ If player write `"EAT APPLE"`, and the current location is `1`, and the `objAPPL
 If any condition fails (`AT` or `CARRIED`) the `EAT APPLE` entry stops and try to execute the next one.
 
 You can read more about all the existing contacts in the wiki section about them.
+
+> **DAAD V3 condacts**: when targeting a V3 DDB, three additional native condacts are available inside `/PRO` entries — `XMES`, `INDIR` and `SETAT`. They are emitted by DRC for the corresponding source-level constructs and are always a no-op when the DDB is loaded by a V2 interpreter. See the [V3 native condacts reference](MSX2DAAD-Wiki:-DAAD-Condacts:-a-quick-reference#daad-v3-native-condacts).
 
 #### /PRO 6
 

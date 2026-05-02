@@ -72,4 +72,15 @@ If you use the `XMESSAGE` virtual condact to externalize some texts to a disk fi
 
 You **must rename** it to `TEXTS.XDB` and copy it to your adventure disk.
 
+***
+
+## DAAD V2 vs V3 targets
+
+DRC can emit either a **V2** or a **V3** DDB. **MSX2DAAD v3.0.0** loads both transparently — the engine auto-detects the DDB version on load — so your choice is mostly about which language features you want available in the source:
+
+- **V3 adds** three native condacts (`XMES`, `INDIR`, `SETAT`), new flag-53 bitmask semantics for the parser/object subsystem (`F53_DOALLNONE`, `F53_ALTFLAGS`, `F53_NOPRONOUN`, `F53_PREPFIRST`, `F53_UNRECWRD`), and changes the behaviour of `PAUSE 0`, `SYNONYM` and `EXTERN`.
+- **V3 deprecates** the entire MALUVA `EXTERN` dispatch — V3 adventures must use the native `XMES` condact for external texts. There is currently no V3-native replacement for `XSAVE`/`XLOAD` (they are no-ops on V3 DDBs).
+
+See the [Condacts quick reference](MSX2DAAD-Wiki:-DAAD-Condacts:-a-quick-reference#daad-v3-native-condacts) for the full list of V3-only behaviours.
+
 
