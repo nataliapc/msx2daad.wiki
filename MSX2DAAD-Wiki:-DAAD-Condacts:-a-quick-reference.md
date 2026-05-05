@@ -731,7 +731,7 @@ Will restart the currently executing table, allowing.
 
 Another powerful action which allows the implementation 'ALL' type command.
 
-1 - An attempt is made to find an object at Location locno. If this is unsuccessful the DOALL is cancelled and action DONE is performed.  
+1 - An attempt is made to find an object at Location locno. If this is unsuccessful the DOALL is cancelled and actions NOTDONE and NEWTEXT are performed.  
 2 - The object number is converted into the LS Noun1 (and Adjective1 if present) by reference to the object definition section. If Noun(Adjective)1 matches Noun(Adjective)2 then a return is made to step 1. This implements the "Verb ALL EXCEPT object" facility of the parser.  
 3 - The next condact and/or entry in the table is then considered. This effectively converts a phrase of "Verb All" into "Verb object" which is then processed by the table as if the player had typed it in.  
 4 - When an attempt is made to exit the current table, if the DOALL is still active (i.e. has not been cancelled by an action) then the attention of DAAD is returned to the DOALL as from step 1; with the object search continuing from the next highest object number to that just considered.  
